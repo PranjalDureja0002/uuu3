@@ -1,0 +1,11 @@
+Hi all,
+
+Please find attached a solution approach for the Flipkart CAT data extraction pipeline that we can consider going forward.
+
+The core idea is moving from a single long prompt to a skills-based approach, where each vendor is represented as a self-contained skill. This keeps the pipeline robust for existing vendors and makes onboarding new vendors straightforward, without prompt edits each time.
+
+The document walks through four end-to-end examples covering the common scenarios, along with how the skills themselves should be structured.
+
+Happy to walk through it on a call if useful.
+
+Thanks
